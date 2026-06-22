@@ -1,0 +1,59 @@
+Linkedin
+www.linkedin.com/in/yoshi-saburo-395168407
+
+
+Work Experience
+Software Engineer (Full-Stack)
+SHIFT Inc. | Osaka, Japan | 2018 – 2022
+
+Engineered scalable full-stack applications using React, TypeScript, and Node.js, driving development from initial architecture through to production deployment.
+
+Spearheaded the modernization of legacy applications by migrating Angular codebases to React, establishing a reusable component library that accelerated frontend delivery by 30%.
+
+Architected real-time data pipelines and messaging features using WebSockets and RESTful APIs, significantly reducing latency for client-facing dashboards.
+
+Aligned with the company's core focus on software quality by implementing rigorous CI/CD pipelines, comprehensive end-to-end testing (Cypress, Jest), and advanced error logging.
+
+Integrated cloud-based machine learning APIs into existing workflows to automate data categorization, reducing manual administrative overhead across internal systems.
+
+Software Engineer
+Rise UP Co., Ltd. | Osaka, Japan | 2013 – 2017
+
+Played a key role in developing high-volume e-commerce platforms and user-facing applications to support the company's retail operations and customer engagement.
+
+Led the transition to cross-platform mobile development using early adoptions of React Native, replacing legacy hybrid solutions and improving app performance on both iOS and Android.
+
+Designed robust transactional backends, utilizing MySQL for secure order processing and MongoDB for flexible, high-speed product catalog management.
+
+Integrated third-party payment gateways and real-time inventory synchronization APIs to handle high concurrency during peak sales and promotional events.
+
+Optimized database schemas and queries to resolve bottlenecks, ensuring sub-second page load times across the mobile and web storefronts.
+
+Jr. Software Developer
+Livedoor | Tokyo, Japan | 2009 – 2013
+
+Contributed to the backend development of one of Japan’s largest web portals and blog services, building infrastructure capable of handling millions of daily active users.
+
+Developed and maintained core features using LAMP stack technologies (PHP, Linux, Apache) and managed high-throughput database interactions in MySQL.
+
+Mitigated database latency by implementing Memcached caching layers and resolving complex N+1 query issues, ensuring system stability during severe traffic spikes.
+
+Built dynamic, cross-browser compatible frontend interfaces utilizing HTML, CSS, and jQuery, adhering to strict web accessibility and SEO standards of the era.
+
+Participated in the team's transition from legacy SVN version control to Git, establishing more streamlined code review and deployment practices.
+
+
+Skill
+Languages & Core Frameworks: Expert in TypeScript, JavaScript (ES6+), and Node.js for building scalable, type-safe enterprise applications. Experienced in PHP and Perl for managing high-traffic, legacy-to-modern system transitions.
+
+Frontend Development: Specialized in React and Next.js for modern SPAs, with professional experience in Angular and jQuery for legacy migrations. Expert in Responsive Design, CSS3/SASS, and building reusable, accessible component libraries.
+
+Backend & API Architecture: Extensive experience architecting RESTful APIs, BFF (Backend for Frontend) patterns, and NestJS microservices. Skilled in real-time communication using WebSockets and high-velocity data processing.
+
+Mobile Development: Proven track record in cross-platform mobile engineering using React Native for iOS and Android deployment.
+
+AI & Data Engineering: Skilled in AI Orchestration including prompt engineering, LLM integration, and automated web scraping pipelines. Experienced in Data Annotation and building deterministic Human-in-the-Loop (HITL) validation systems.
+
+Databases & Storage: Proficient in PostgreSQL and MySQL for relational, transactional data. Advanced expertise in Document DBs (MongoDB) and Graph databases (Neo4j) for complex ontologies.
+
+DevOps & Quality: Expert in CI/CD workflows via GitHub Actions, Docker containerization, and comprehensive testing suites using Jest and Cypress.
